@@ -216,7 +216,7 @@ The analysis and visualisations in this repository are my work. Dataset ownershi
 ## Project details
 
 - **Project:** E-Commerce Sales Performance Analysis
-- **Project context:** Internship project — Primoer
+- **Project context:** Internship project — Primeor Solutions
 - **Domain:** E-commerce / Retail
 - **Analysis period:** 2011–2014
 - **Dataset size after cleaning:** 51,246 records
