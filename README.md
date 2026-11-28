@@ -37,7 +37,7 @@ This project follows the journey from data preparation and SQL analysis to a thr
       <sub><b>Orders</b></sub>
     </td>
     <td align="center" width="20%">
-      <h2>$505</h2>
+      <h2>$503.6</h2>
       <sub><b>Avg. Order Value</b></sub>
     </td>
     <td align="center" width="20%">
