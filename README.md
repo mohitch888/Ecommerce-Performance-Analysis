@@ -1,6 +1,6 @@
 # E-Commerce Sales Analytics
-
-An end-to-end e-commerce sales analytics project covering 2011–2014. The project uses Excel, MySQL and Power BI to examine sales performance, profitability, markets, products, customers and seasonality, then translates the findings into business recommendations.
+What drives sales? Which markets generate the highest revenue? Which products deliver the most profit, and where is the business losing money?
+This end-to-end E-Commerce Sales Analytics project explores these questions using Excel, MySQL and Power BI, analysing sales performance, profitability, customer behaviour, product trends and seasonality to uncover actionable business insights and recommendations.
 
 ## Dashboard Preview
 
